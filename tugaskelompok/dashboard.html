@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Universitas Padjadjaran</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Header -->
+        <header class="dashboard-header">
+            <div class="header-left">
+                <img src="assets/images.jpeg" alt="Logo Universitas Padjadjaran" class="logo">
+                <h1>Universitas Padjadjaran</h1>
+            </div>
+            <div class="header-right">
+                <span id="greeting" class="greeting"></span>
+                <button id="logoutBtn" class="btn-secondary">Keluar</button>
+            </div>
+        </header>
+
+        <!-- Navigation -->
+        <nav class="dashboard-nav">
+            <ul>
+                <li><a href="dashboard.html" class="nav-link active">Dashboard</a></li>
+                <li><a href="fakultas.html" class="nav-link">Fakultas & Program Studi</a></li>
+                <li><a href="penelitian.html" class="nav-link">Penelitian & Inovasi</a></li>
+                <li class="dropdown">
+                    <a href="#" class="nav-link">Laporan ▾</a>
+                    <div class="dropdown-content">
+                        <a href="#">Laporan Akademik</a>
+                        <a href="#">Laporan Kegiatan Mahasiswa</a>
+                    </div>
+                </li>
+                <li><a href="kontak.html" class="nav-link">Kontak & Informasi</a></li>
+            </ul>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="dashboard-main">
+            <div class="dashboard-cards">
+
+                <div class="card">
+                    <h3>Tentang UNPAD</h3>
+                    <p>Universitas Padjadjaran adalah perguruan tinggi negeri di Jawa Barat yang berkomitmen pada pendidikan, penelitian, dan pengabdian kepada masyarakat.</p>
+                    <a href="stok.html" class="btn-primary">Selengkapnya</a>
+                </div>
+                
+                <div class="card">
+                    <h3>Fakultas & Program Studi</h3>
+                    <p>UNPAD memiliki beragam fakultas dan program studi yang unggul di tingkat nasional dan internasional.</p>
+                    <a href="fakultas.html" class="btn-primary">Lihat Fakultas</a>
+                </div>
+                
+                <div class="card">
+                    <h3>Penelitian & Inovasi</h3>
+                    <p>Temukan berbagai penelitian, inovasi, dan publikasi terbaru yang dikembangkan oleh civitas akademika UNPAD.</p>
+                    <a href="penelitian.html" class="btn-primary">Jelajahi</a>
+                </div>
+                
+                <div class="card">
+                    <h3>Kegiatan Mahasiswa</h3>
+                    <p>Ikuti kegiatan kemahasiswaan, organisasi, dan pengabdian masyarakat yang aktif di lingkungan kampus.</p>
+                    <a href="kegiatan.html" class="btn-primary">Lihat Kegiatan</a>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
