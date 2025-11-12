@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fakultas & Program Studi - Universitas Padjadjaran</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="dashboard-container">
+
+        <!-- Header -->
+        <header class="dashboard-header">
+            <div class="header-left">
+                <img src="assets/images.jpeg" alt="Logo Universitas Padjadjaran" class="logo">
+                <h1>Universitas Padjadjaran</h1>
+            </div>
+            <div class="header-right">
+                <span id="greeting" class="greeting"></span>
+                <button id="logoutBtn" class="btn-secondary">Keluar</button>
+            </div>
+        </header>
+
+        <!-- Navigation -->
+        <nav class="dashboard-nav">
+            <ul>
+                <li><a href="dashboard.html" class="nav-link">Dashboard</a></li>
+                <li><a href="fakultas.html" class="nav-link active">Fakultas & Program Studi</a></li>
+                <li><a href="penelitian.html" class="nav-link">Penelitian & Inovasi</a></li>
+                <li class="dropdown">
+                    <a href="#" class="nav-link">Laporan ▾</a>
+                    <div class="dropdown-content">
+                        <a href="#">Laporan Akademik</a>
+                        <a href="#">Laporan Kegiatan Mahasiswa</a>
+                    </div>
+                </li>
+                <li><a href="kontak.html" class="nav-link">Kontak</a></li>
+            </ul>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="dashboard-main">
+            <section class="stok-main">
+                <h2 style="color:#31694E; margin-bottom: 1rem;">Fakultas & Program Studi</h2>
+                <p style="margin-bottom: 2rem;">
+                    Universitas Padjadjaran (UNPAD) memiliki berbagai fakultas dan program studi unggulan yang tersebar di berbagai bidang ilmu.
+                    Berikut adalah daftar fakultas beserta beberapa contoh program studinya.
+                </p>
+
+                <div class="dashboard-cards">
+                    <!-- Fakultas Hukum -->
+                    <div class="card">
+                        <h3>Fakultas Hukum</h3>
+                        <p>Program Studi:</p>
+                        <ul style="text-align:left;">
+                            <li>Ilmu Hukum (S1)</li>
+                            <li>Magister Hukum (S2)</li>
+                            <li>Doktor Ilmu Hukum (S3)</li>
+                        </ul>
+                    </div>
+
+                    <!-- Fakultas Ekonomi dan Bisnis -->
+                    <div class="card">
+                        <h3>Fakultas Ekonomi dan Bisnis</h3>
+                        <p>Program Studi:</p>
+                        <ul style="text-align:left;">
+                            <li>Ekonomi Pembangunan (S1)</li>
+                            <li>Manajemen (S1)</li>
+                            <li>Akuntansi (S1)</li>
+                            <li>Ilmu Ekonomi (S2 & S3)</li>
+                        </ul>
+                    </div>
+
+                    <!-- Fakultas Kedokteran -->
+                    <div class="card">
+                        <h3>Fakultas Kedokteran</h3>
+                        <p>Program Studi:</p>
+                        <ul style="text-align:left;">
+                            <li>Pendidikan Dokter (S1)</li>
+                            <li>Ilmu Keperawatan (S1)</li>
+                            <li>Pendidikan Dokter Spesialis</li>
+                        </ul>
+                    </div>
+
+                    <!-- Fakultas Ilmu Komunikasi -->
+                    <div class="card">
+                        <h3>Fakultas Ilmu Komunikasi</h3>
+                        <p>Program Studi:</p>
+                        <ul style="text-align:left;">
+                            <li>Ilmu Komunikasi (S1)</li>
+                            <li>Hubungan Masyarakat (S1)</li>
+                            <li>Jurnalistik (S1)</li>
+                            <li>Manajemen Komunikasi (S1)</li>
+                        </ul>
+                    </div>
+
+                    <!-- Fakultas Pertanian -->
+                    <div class="card">
+                        <h3>Fakultas Pertanian</h3>
+                        <p>Program Studi:</p>
+                        <ul style="text-align:left;">
+                            <li>Agronomi (S1)</li>
+                            <li>Ilmu Tanah (S1)</li>
+                            <li>Proteksi Tanaman (S1)</li>
+                            <li>Magister Agribisnis (S2)</li>
+                        </ul>
+                    </div>
+
+                    <!-- Fakultas Teknologi Industri Pertanian -->
+                    <div class="card">
+                        <h3>Fakultas Teknologi Industri Pertanian</h3>
+                        <p>Program Studi:</p>
+                        <ul style="text-align:left;">
+                            <li>Teknologi Pangan (S1)</li>
+                            <li>Teknologi Industri Pertanian (S1)</li>
+                            <li>Teknologi Bioproses (S1)</li>
+                        </ul>
+                    </div>
+
+                    <!-- Fakultas Ilmu Sosial dan Ilmu Politik -->
+                    <div class="card">
+                        <h3>Fakultas Ilmu Sosial dan Ilmu Politik</h3>
+                        <p>Program Studi:</p>
+                        <ul style="text-align:left;">
+                            <li>Administrasi Publik (S1)</li>
+                            <li>Hubungan Internasional (S1)</li>
+                            <li>Sosiologi (S1)</li>
+                            <li>Ilmu Pemerintahan (S1)</li>
+                        </ul>
+                    </div>
+
+                    <!-- Fakultas Farmasi -->
+                    <div class="card">
+                        <h3>Fakultas Farmasi</h3>
+                        <p>Program Studi:</p>
+                        <ul style="text-align:left;">
+                            <li>Farmasi (S1)</li>
+                            <li>Profesi Apoteker</li>
+                            <li>Magister Farmasi (S2)</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

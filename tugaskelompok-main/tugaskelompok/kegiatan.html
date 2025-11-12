@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kegiatan Mahasiswa - Universitas Padjadjaran</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="dashboard-container">
+
+        <!-- Header -->
+        <header class="dashboard-header">
+            <div class="header-left">
+                <img src="assets/images.jpeg" alt="Logo Universitas Padjadjaran" class="logo">
+                <h1>Universitas Padjadjaran</h1>
+            </div>
+            <div class="header-right">
+                <span id="greeting" class="greeting"></span>
+                <button id="logoutBtn" class="btn-secondary">Keluar</button>
+            </div>
+        </header>
+
+        <!-- Navigation -->
+        <nav class="dashboard-nav">
+            <ul>
+                <li><a href="dashboard.html" class="nav-link">Dashboard</a></li>
+                <li><a href="fakultas.html" class="nav-link">Fakultas & Program Studi</a></li>
+                <li><a href="penelitian.html" class="nav-link">Penelitian & Inovasi</a></li>
+                <li><a href="kegiatan.html" class="nav-link active">Kegiatan Mahasiswa</a></li>
+                <li class="dropdown">
+                    <a href="#" class="nav-link">Laporan ▾</a>
+                    <div class="dropdown-content">
+                        <a href="#">Laporan Akademik</a>
+                        <a href="#">Laporan Kegiatan Mahasiswa</a>
+                    </div>
+                </li>
+                <li><a href="kontak.html" class="nav-link">Kontak</a></li>
+            </ul>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="dashboard-main">
+            <section class="stok-main">
+                <h2 style="color:#31694E; margin-bottom: 1rem;">Kegiatan Mahasiswa</h2>
+                <p style="margin-bottom: 2rem;">
+                    Universitas Padjadjaran (UNPAD) memiliki berbagai kegiatan kemahasiswaan yang mendukung pengembangan diri, kreativitas, dan kepemimpinan mahasiswa.
+                    Kegiatan ini menjadi bagian penting dalam membentuk karakter unggul, berwawasan global, dan berjiwa sosial.
+                </p>
+
+                <div class="dashboard-cards">
+
+                    <!-- Organisasi Mahasiswa -->
+                    <div class="card">
+                        <h3>Organisasi Mahasiswa</h3>
+                        <p>
+                            Berbagai organisasi seperti BEM, DPM, dan Himpunan Mahasiswa di setiap fakultas berperan aktif dalam pengembangan kepemimpinan dan advokasi kampus.
+                        </p>
+                      
+                    </div>
+
+                    <!-- Unit Kegiatan Mahasiswa (UKM) -->
+                    <div class="card">
+                        <h3>Unit Kegiatan Mahasiswa (UKM)</h3>
+                        <p>
+                            UNPAD memiliki puluhan UKM yang bergerak di bidang seni, olahraga, sosial, dan lingkungan, seperti Padjadjaran Marching Band, PSM, dan Mapala.
+                        </p>
+                        
+                    </div>
+
+                    <!-- Kegiatan Sosial dan Pengabdian -->
+                    <div class="card">
+                        <h3>Kegiatan Sosial & Pengabdian</h3>
+                        <p>
+                            Mahasiswa aktif dalam kegiatan sosial seperti Kuliah Kerja Nyata (KKN), bakti sosial, dan pemberdayaan masyarakat di berbagai daerah.
+                        </p>
+                        
+                    </div>
+
+                    <!-- Prestasi Mahasiswa -->
+                    <div class="card">
+                        <h3>Prestasi Mahasiswa</h3>
+                        <p>
+                            Mahasiswa UNPAD meraih berbagai prestasi nasional dan internasional dalam bidang akademik, debat, karya ilmiah, hingga olahraga.
+                        </p>
+                        
+                    </div>
+
+                    <!-- Kegiatan Internasional -->
+                    <div class="card">
+                        <h3>Kegiatan Internasional</h3>
+                        <p>
+                            Melalui program pertukaran pelajar, konferensi, dan kegiatan internasional, mahasiswa UNPAD aktif memperluas wawasan global mereka.
+                        </p>
+                       
+                    </div>
+
+                    <!-- Pelatihan & Seminar -->
+                    <div class="card">
+                        <h3>Pelatihan & Seminar</h3>
+                        <p>
+                            UNPAD rutin mengadakan seminar, workshop, dan pelatihan kewirausahaan untuk membekali mahasiswa dengan keterampilan abad ke-21.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Bagian Tambahan -->
+                <div class="dummy-section">
+                    <h3 style="color:#31694E;">Beberapa UKM Populer di UNPAD</h3>
+                    <ul style="margin-top:1rem; line-height:1.8;">
+                        <li>Padjadjaran Marching Band (PMB)</li>
+                        <li>Paduan Suara Mahasiswa (PSM) UNPAD</li>
+                        <li>Mapala Gunung Geulis</li>
+                        <li>Teater Ganesha</li>
+                        <li>UKM Sepak Bola & Basket UNPAD</li>
+                        <li>UNPAD Debate Society (UDS)</li>
+                    </ul>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
